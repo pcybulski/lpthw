@@ -1,0 +1,81 @@
+pawel@pawel-Precision-WorkStation-T3500:~/lpthw/Exercise_25$ python
+Python 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import ex25
+>>> sentence = "All good things come to those who wait."
+>>> words = ex25.break_words(sentence)
+>>> words
+['All', 'good', 'things', 'come', 'to', 'those', 'who', 'wait.']
+>>> sorted_words = ex25.sort_words(words)
+>>> sorted_words
+['All', 'come', 'good', 'things', 'those', 'to', 'wait.', 'who']
+>>> ex25.print_first_word(words)
+All
+>>> ex25.print_last_word(words)
+wait.
+>>> words
+['good', 'things', 'come', 'to', 'those', 'who']
+>>> ex25.print_first_word(sorted_words)
+All
+>>> ex25.print_last_word(sorted_words)
+who
+>>> sorted_words
+['come', 'good', 'things', 'those', 'to', 'wait.']
+>>> sorted_words = ex25.sort_sentence(sentence)
+>>> sorted_words
+['All', 'come', 'good', 'things', 'those', 'to', 'wait.', 'who']
+>>> ex25.print_first_and_last(sentence)
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+  File "/home/pawel/lpthw/Exercise_25/ex25.py", line 27, in print_first_and_last
+    words = break_word(sentence)
+            ^^^^^^^^^^
+NameError: name 'break_word' is not defined. Did you mean: 'break_words'?
+>>> ex25.print_first_and_last(sentence)
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+  File "/home/pawel/lpthw/Exercise_25/ex25.py", line 27, in print_first_and_last
+    words = break_words(sentence)
+            ^^^^^^^^^^
+NameError: name 'break_word' is not defined. Did you mean: 'break_words'?
+>>> 
+pawel@pawel-Precision-WorkStation-T3500:~/lpthw/Exercise_25$ python
+Python 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> ex25.print_first_and_last(sentence)
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+NameError: name 'ex25' is not defined
+>>> import ex25
+>>> ex25.print_first_and_last(sentence)
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+NameError: name 'sentence' is not defined
+>>> sentence = "All good things come to those who wait."
+>>> ex25.print_first_and_last(sentence)
+All
+wait.
+>>> ex25.print_first_and_last_sorted(sentence)
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+AttributeError: module 'ex25' has no attribute 'print_first_and_last_sorted'. Did you mean: 
+'print_firs_and_last_sorted'?
+>>> import ex25
+>>> ex25.print_first_and_last_sorted(sentence)
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+AttributeError: module 'ex25' has no attribute 'print_first_and_last_sorted'. Did you mean: 
+'print_firs_and_last_sorted'?
+>>> 
+pawel@pawel-Precision-WorkStation-T3500:~/lpthw/Exercise_25$ python
+Python 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import ex25
+>>> sentence = "All good things come to those who wait."
+>>> ex25.print_first_and_last_sorted(sentence)
+All
+who
+>>> 
+pawel@pawel-Precision-WorkStation-T3500:~/lpthw/Exercise_25$ touch terminal_output.txt
+pawel@pawel-Precision-WorkStation-T3500:~/lpthw/Exercise_25$ 
+
